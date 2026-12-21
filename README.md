@@ -1,4 +1,4 @@
-Wellcome 
+WELLCOME
 
 This application is part of a personal project developed for technicians, designed to quickly check PC and laptop specifications.
 
